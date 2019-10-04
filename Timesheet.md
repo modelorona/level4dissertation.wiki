@@ -1,3 +1,4 @@
+## Week 2
 30/09/2019
 Spent 2.5 hours reading paper written by Dimitris (5-7:30pm)
 
