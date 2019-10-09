@@ -18,3 +18,9 @@ Spent 2 hours reading paper written by Kristina (3-5pm)
 ## Week 3
 07/10/2019
 5 hours researching how to get processes to list. This was not accomplished, but a way to get usage stats was found.
+
+08/10/2019
+No work was done today.
+
+09/10/2019
+1 hour on reading up on usage stats api.
