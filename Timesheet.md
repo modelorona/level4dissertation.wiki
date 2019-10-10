@@ -24,3 +24,5 @@ No work was done today.
 
 09/10/2019
 1 hour on reading up on usage stats api.
+
+10/10/2019 .5 hour meeting with Matthew to discuss going forward
