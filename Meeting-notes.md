@@ -9,3 +9,14 @@ Various ideas were discussed on how to take the idea further. One way was to exp
 
 #### Post meeting goals set
 Research how to get apps installed, apps running, and apps being currently used. This, coupled with location data and previous parameters, could be used to enhance the overall idea. It can also be used to find the categories of each app, and somehow use that.
+
+## Week 3
+#### Preparation
+
+There were a lot of interviews during the week that took up my time, and I could not read any additional material. I did, however, manage to explore various ways to get running apps, and created a small demo using the UsageStats api, since the previous methods of getting running processes are deprecated and do not work as expected whatsoever.
+
+#### During the meeting
+Non-visible services were brought up, as the demo currently gets those that are in the foreground and directly used by the user. It would be useful to explore to see if that's a possibility. Also some designs for data storage were discussed but nothing was decided.
+
+#### Post meeting goals set
+Create a basic logger, see how durable it is. See how much space data will take with aggressive recording. Read the two articles from last week. Consider designs for data storage and processing so that we do not have a chance whatsoever to see it.
