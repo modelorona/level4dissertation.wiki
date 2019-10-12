@@ -5,8 +5,10 @@ The first implementation will focus on getting the required data and storing it 
 
 ### Initial research
 Initial research focused on trying to see how SQLite stores data in regards to size. It would be good to have some estimates of how much storage space is used so that the application does not overwhelm the user device.
+
 https://www.sqlite.org/limits.html
 
+https://www.sqlite.org/datatype3.html
 
 ### Design
 
