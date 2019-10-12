@@ -1,0 +1,12 @@
+### Goal
+Create a logger that can save non-identifiable (?) information about the user's usage statistics using the UsageStats API. Ideally this would be saved on the device and processed on the device. However, various designs will have to be considered that explore the exporting of data while still being ethically correct.
+
+The first implementation will focus on getting the required data and storing it internally on the device, using the Room API provide by Google, which is a layer over SQLite.
+
+### Initial research
+Initial research focused on trying to see how SQLite stores data in regards to size. It would be good to have some estimates of how much storage space is used so that the application does not overwhelm the user device.
+https://www.sqlite.org/limits.html
+
+
+### Design
+
