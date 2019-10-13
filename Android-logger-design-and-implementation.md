@@ -14,11 +14,19 @@ https://www.sqlite.org/datatype3.html
 
 ### Data collected
 timestamp
+
 lastTimeVisible()
+
 packageName()
+
 lastTimeUsed()
+
 lastTimeInForeground()
+
 totalTimeForegroundUsed()
+
 totalTimeInForeground()
+
 totalTimeVisible()
+
 *to think about* -> NetworkUsageAPi
