@@ -29,4 +29,4 @@ totalTimeInForeground()
 
 totalTimeVisible()
 
-*to think about* -> NetworkUsageAPi
+*to think about* -> [NetworkUsageAPI](https://developer.android.com/reference/android/app/usage/NetworkStatsManager#top_of_page)
