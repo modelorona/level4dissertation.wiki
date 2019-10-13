@@ -10,19 +10,26 @@ Spent 2.5 hours reading paper written by Edward (9-11:30am)
 Spent 2 hours reading paper written by Kristina (3-5pm)
 
 03/10/2019
-.5 hour meeting with Matthew to discuss going forward
+.5 hour meeting with Matthew to discuss going forward (1-1:30pm)
 
 04/10/2019
-.5 hour light research into how Android handles processes and how it can get them
+.5 hour light research into how Android handles processes and how it can get them (5-5:30pm)
 
 ## Week 3
 07/10/2019
-5 hours researching how to get processes to list. This was not accomplished, but a way to get usage stats was found.
+5 hours researching how to get processes to list. This was not accomplished, but a way to get usage stats was found. (7pm-12)
 
 08/10/2019
 No work was done today.
 
 09/10/2019
-1 hour on reading up on usage stats api.
+1 hour on reading up on usage stats api. (9pm to 10)
 
-10/10/2019 .5 hour meeting with Matthew to discuss going forward
+10/10/2019
+.5 hour meeting with Matthew to discuss going forward (1-1:30pm)
+
+11/10/2019
+No work was done
+
+12/10/2019
+4 hours thinking about what the first version of the logger should look like, and exploring the api capabilities and what data to get and how to structure it (12 to 4pm)
