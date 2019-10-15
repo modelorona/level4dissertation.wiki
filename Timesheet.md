@@ -33,3 +33,10 @@ No work was done
 
 12/10/2019
 4 hours thinking about what the first version of the logger should look like, and exploring the api capabilities and what data to get and how to structure it (12 to 4pm)
+
+## Week 4
+14/10/2019
+1 hour thinking about database design and what data will need to be saved (8-9pm)
+
+15/10/2019
+6 hours working on implementing database (6-12pm)
