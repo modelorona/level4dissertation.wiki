@@ -35,3 +35,12 @@ totalTimeInForeground()
 totalTimeVisible()
 
 *to think about* -> [NetworkUsageAPI](https://developer.android.com/reference/android/app/usage/NetworkStatsManager#top_of_page)
+
+### Implementation
+The current idea is for the app to log data 6 times every day, in 4 hour intervals. This will allow me to see if the internal storage fills up quickly and if I would be able to increase the data collection rate. It will also see if it makes more sense to slow it down.
+
+The service would ideally be a background service that runs at specified times exactly. However when exploring the options to do this, a more battery optimised method would be to use WorkManager. AlarmManager could also be used, to run exactly when specified. That being said, the end result may be a combination of the two, or just try to be as efficient as possible and use WorkManager. 
+
+The first version will use WorkManager.
+
+[This link](https://developer.android.com/topic/libraries/architecture/workmanager/how-to/recurring-work) contains some information about creating recurring tasks.
