@@ -11,6 +11,11 @@ https://www.sqlite.org/limits.html
 https://www.sqlite.org/datatype3.html
 
 ### Design
+The current setup of the device database is shown below in the diagram.
+
+![database design](https://i.ibb.co/VvyQwXY/Android-Room-DB.png)
+
+The insertion and retrieval of data is handled by the Android Room persistence library. At the moment, data can only be added, retrieved, and deleted. Other functions are currently not deemed important.
 
 ### Data collected
 timestamp
