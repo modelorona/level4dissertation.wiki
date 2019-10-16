@@ -34,7 +34,9 @@ totalTimeInForeground()
 
 totalTimeVisible()
 
-*to think about* -> [NetworkUsageAPI](https://developer.android.com/reference/android/app/usage/NetworkStatsManager#top_of_page)
+*to think about* -> [NetworkUsage API](https://developer.android.com/reference/android/app/usage/NetworkStatsManager#top_of_page)
+
+[ApplicationInfo API](https://developer.android.com/reference/android/content/pm/ApplicationInfo.html)
 
 ### Implementation
 The current idea is for the app to log data 6 times every day, in 4 hour intervals. This will allow me to see if the internal storage fills up quickly and if I would be able to increase the data collection rate. It will also see if it makes more sense to slow it down.
