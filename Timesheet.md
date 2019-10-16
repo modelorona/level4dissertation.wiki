@@ -40,3 +40,6 @@ No work was done
 
 15/10/2019
 6 hours working on implementing database (6-12pm)
+
+16/10/2019
+4 hours working on creating scheduled task and displaying data for demo (8-12pm)
