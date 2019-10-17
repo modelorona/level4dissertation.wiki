@@ -43,3 +43,6 @@ No work was done
 
 16/10/2019
 5 hours working on creating scheduled task and displaying data for demo (8-1:00am)
+
+17/10/2019
+.5 hours meeting with Matthew
