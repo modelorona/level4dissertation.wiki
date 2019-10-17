@@ -20,3 +20,15 @@ Non-visible services were brought up, as the demo currently gets those that are 
 
 #### Post meeting goals set
 Create a basic logger, see how durable it is. See how much space data will take with aggressive recording. Read the two articles from last week. Consider designs for data storage and processing so that we do not have a chance whatsoever to see it.
+
+
+## Week 4
+#### Preparation
+There was a demo application made that showed the data being recorded as well as how much space it takes (around 96k per commit, ~10mb in 10 days). Commit in reference to this is [here].(https://github.com/modelorona/level4dissertation/tree/8b60d9fe74a4672c99683115bd722460eb9c33f3)
+
+
+#### During the meeting
+App was discussed. Do not filter out system apps, perhaps only take those that have been used. Look at gathering hardware radios used. Think about how tools that are social may be used less by more socially anxious people. Look at category of apps. Also consider which category listing to use (home vs foreign market). See if network usage stats is helpful.
+
+#### Post meeting goals set
+Have the logger fully working and gather some people to do a preliminary run to see how it performs as well as see if the data is sound.
