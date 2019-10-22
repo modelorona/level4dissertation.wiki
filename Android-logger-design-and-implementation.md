@@ -46,3 +46,8 @@ The service would ideally be a background service that runs at specified times e
 The first version will use WorkManager.
 
 [This link](https://developer.android.com/topic/libraries/architecture/workmanager/how-to/recurring-work) contains some information about creating recurring tasks.
+
+
+### Some thoughts on making it non-obtrusive
+https://developer.android.com/reference/androidx/work/Constraints.Builder could use this to set constraints.
+The trial run will not have any constraints, as to see how intense it will be on the user's device
