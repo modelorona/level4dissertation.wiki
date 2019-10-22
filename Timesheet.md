@@ -46,3 +46,7 @@ No work was done
 
 17/10/2019
 .5 hours meeting with Matthew
+
+## Week 5
+22/10/2019
+6 hours on implementing app for doing trial run. (6-12pm)
