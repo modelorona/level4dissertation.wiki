@@ -56,3 +56,5 @@ The trial run will not have any constraints, as to see how intense it will be on
 
 https://stackoverflow.com/questions/40440710/background-service-using-alarm-manager piece of shit system
 https://stackoverflow.com/questions/10684077/alarmmanager-not-working
+https://proandroiddev.com/a-fusion-between-workmanager-and-alarmmanager-fe188e8b53dc
+https://www.andreasschrade.com/android-how-to-workmanager
