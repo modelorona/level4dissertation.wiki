@@ -53,3 +53,6 @@ https://developer.android.com/reference/androidx/work/Constraints.Builder could 
 The trial run will not have any constraints, as to see how intense it will be on the user's device
 
 22/10/19 -> switch to JobIntentService from AsyncTask to allow usage of AlarmManager. Since AlarmManager should be more battery intensive, it requires services (ffs)
+
+https://stackoverflow.com/questions/40440710/background-service-using-alarm-manager piece of shit system
+https://stackoverflow.com/questions/10684077/alarmmanager-not-working
