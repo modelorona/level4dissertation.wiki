@@ -49,4 +49,4 @@ No work was done
 
 ## Week 5
 22/10/2019
-6 hours on implementing app for doing trial run. (6-12pm)
+7.5 hours on implementing app for doing trial run. (6pm-1:30am)
