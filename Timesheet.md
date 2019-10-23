@@ -50,3 +50,6 @@ No work was done
 ## Week 5
 22/10/2019
 7.5 hours on implementing app for doing trial run. (6pm-1:30am)
+
+23/10/2019
+1 hour reading up on various ways to do background tasks effectively
