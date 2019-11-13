@@ -53,3 +53,12 @@ No work was done
 
 23/10/2019
 1 hour reading up on various ways to do background tasks effectively
+
+## Week 6
+No work was done as week was full of interviews.
+
+## Week 7
+No work was done as I was in Bulgaria for a new passport and also got sick
+
+## Week 8
+13/11/2019
