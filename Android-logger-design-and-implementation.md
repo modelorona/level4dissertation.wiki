@@ -58,3 +58,9 @@ https://stackoverflow.com/questions/40440710/background-service-using-alarm-mana
 https://stackoverflow.com/questions/10684077/alarmmanager-not-working
 https://proandroiddev.com/a-fusion-between-workmanager-and-alarmmanager-fe188e8b53dc
 https://www.andreasschrade.com/android-how-to-workmanager
+
+
+### Problems faced with the alarm manager
+* Battery optimiser needs to be turned off explicitly for the app to run reliably.
+* The UsageStats api will give package names of apps that may have been very recently uninstalled, and these have to be saved as just package name.
+* Random null pointer when doing conversion from list<map> to string
