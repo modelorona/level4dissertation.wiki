@@ -63,4 +63,17 @@ https://www.andreasschrade.com/android-how-to-workmanager
 ### Problems faced with the alarm manager
 * Battery optimiser needs to be turned off explicitly for the app to run reliably.
 * The UsageStats api will give package names of apps that may have been very recently uninstalled, and these have to be saved as just package name.
-* Random null pointer when doing conversion from list<map> to string
+* Random null pointer when doing conversion from list<map> to string (fixed by taking into account uninstalled apps)
+
+
+## Version 1 ready to be tested with people for stability for a couple days (most likely a week).
+* Could not use PreferenceManager as it was deprecated
+* SharedPreference for storing user ID
+* Take test only once
+* First background task begins at exactly (or very close to) midnight and then fires every 4 hours.
+* Must not have battery optimisation turned on
+* Short welcome text
+* Used Ryan's ideas but not code -> modified to be updated
+* Alert dialogs to let user know if score was saved or not
+* Takes application usage times and category
+* Location?
