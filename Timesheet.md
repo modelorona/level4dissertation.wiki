@@ -62,3 +62,4 @@ No work was done as I was in Bulgaria for a new passport and also got sick
 
 ## Week 8
 13/11/2019
+10 hours working on getting version 1 ready to show to Matthew. (12-10pm)
