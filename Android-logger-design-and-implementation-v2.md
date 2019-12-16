@@ -1,0 +1,31 @@
+[Paper 1](https://arxiv.org/pdf/1911.05683.pdf)
+[Paper 2](https://dl.acm.org/citation.cfm?doid=3290605.3300398)
+
+After doing some research, papers 1 and 2 above, I decided that the next version of the logger should collect data during sessions. This will allow me to see what apps are used only when the phone itself is in use, which should greatly eliminate noise and unnecessary extra data.
+
+### Some potential problems
+* I cannot estimate how large the data set will be. For individuals that use their phone a lot, this will be much much larger compared to individuals that do not use it much.
+* This will most likely require me introduce a persistent notification as well as tell the user what data I collect. This is a double edged sword, as it allows me to be transparent and honest, and people may feel more at ease instead of wondering.
+* The UsageStats API may not be updated as frequently as I need i.e. right after the user finishes interacting with the phone. A solution to this could be to schedule when data is collected, or at the end of the study. This would involve me saving the timestamps of start and end. A possible problem to this would be the longevity i.e. how long does UsageStats hold onto data for?
+
+### Must do?
+* Introducing a persistent notification to keep the app alive
+* Introducing a persistent service to keep track of when the screen is turned on and off, and save those timestamps
+* Database changes to account for session times
+* There seems to be a lot of calls, which can be confusing. Try to reduce these if possible. This could happen with the introduction of the persistent notification, as the calls were necessary due to the weird alarm manager in android
+
+### Could do?
+* The user is notified of what is being collected
+* Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
+
+### Should do?
+* The user is informed of what is being collected
+* Encrypt the data locally
+* Figure out how to backup the data to an external database while still preserving privacy
+
+### Would do?
+* See if network usage api could be of any use
+* See if there are any other usage stats apis to use
+
+### What should not change
+* The current way of collecting usage stats data should not change. It should be parameterised, however, to be able to be called with different start and stop times.
