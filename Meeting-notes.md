@@ -32,3 +32,15 @@ App was discussed. Do not filter out system apps, perhaps only take those that h
 
 #### Post meeting goals set
 Have the logger fully working and gather some people to do a preliminary run to see how it performs as well as see if the data is sound.
+
+
+## Week 9
+### Preparation
+None, as was coursework time.
+
+### During the meeting
+Discussed how apple paper took session information. This could be a better way to record data as it would be contained and manipulated individually. This can be accompanied with an always-on notification to make sure the data is collected timely.
+
+### Post meeting goals set
+See how well this data collection works in practice.
+
