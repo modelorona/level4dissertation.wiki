@@ -16,6 +16,7 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 
 ### Could do?
 * Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
+* ~~Allow data collection to be toggled on/off~~ [commit](https://github.com/modelorona/level4dissertation/commit/ecb5811e09cf939658fad460896809fdb24edff3)
 
 ### Should do?
 * The user is informed of what is being collected
