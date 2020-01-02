@@ -29,3 +29,6 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 
 ### What should not change
 * The current way of collecting usage stats data should not change. It should be parameterised, however, to be able to be called with different start and stop times.
+
+### Some problems encountered
+* Android system does not let me listen explicitly to system broadcasts, and seems to kill them when I clear the app (solved with https://stackoverflow.com/questions/42126979/cannot-keep-android-service-alive-after-app-is-closed)
