@@ -9,13 +9,12 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * The UsageStats API may not be updated as frequently as I need i.e. right after the user finishes interacting with the phone. A solution to this could be to schedule when data is collected, or at the end of the study. This would involve me saving the timestamps of start and end. A possible problem to this would be the longevity i.e. how long does UsageStats hold onto data for?
 
 ### Must do?
-* Introducing a persistent notification to keep the app alive
+* ~~Introducing a persistent notification to keep the app alive~~ [commit](https://github.com/modelorona/level4dissertation/commit/18ec47e40cc02d043ce46f3209993f963f44f456)
 * Introducing a persistent service to keep track of when the screen is turned on and off, and save those timestamps
 * Database changes to account for session times
 * There seems to be a lot of calls, which can be confusing. Try to reduce these if possible. This could happen with the introduction of the persistent notification, as the calls were necessary due to the weird alarm manager in android
 
 ### Could do?
-* The user is notified of what is being collected
 * Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
 
 ### Should do?
