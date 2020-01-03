@@ -64,9 +64,22 @@ No work was done as I was in Bulgaria for a new passport and also got sick
 13/11/2019
 10 hours working on getting version 1 ready to show to Matthew. (12-10pm)
 
-## Week ?
+## Week 9
 16/12/2019
 3 hours making plan of action and what to do over winter break (3-6pm)
 
 17/12/2019
 6 hours working on implementing settings screen and buttons (3-9pm)
+
+## Week 10
+No work was done, this was a break.
+
+## Week 11
+01/01/2020
+4 hours spent getting back into rhythm and getting back on track. Added a back button and modified some code (6-10pm)
+
+02/01/2020
+8 hours spent adding persistent notification as well as moving files around, adding icon, and taking care of broadcast receivers in light of new information that the new version of android handles them differently (4-11:59pm)
+
+03/01/2020
+1 hour spent trying to make the session tracker work but no luck. Explored solutions on the internet to see if something already existed (12-1am)
