@@ -14,11 +14,13 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * Database changes to account for session times
 * There seems to be a lot of calls, which can be confusing. Try to reduce these if possible. This could happen with the introduction of the persistent notification, as the calls were necessary due to the weird alarm manager in android
 
-### Could do?
+### Should do?
 * Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
+* Integrate build system to build apk for easy downloads
+* Write tests
 * ~~Allow data collection to be toggled on/off~~ [commit](https://github.com/modelorona/level4dissertation/commit/ecb5811e09cf939658fad460896809fdb24edff3)
 
-### Should do?
+### Could do?
 * The user is informed of what is being collected
 * Encrypt the data locally
 * Figure out how to backup the data to an external database while still preserving privacy
