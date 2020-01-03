@@ -32,3 +32,4 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 
 ### Some problems encountered
 * Android system does not let me listen explicitly to system broadcasts, and seems to kill them when I clear the app (solved with https://stackoverflow.com/questions/42126979/cannot-keep-android-service-alive-after-app-is-closed)
+* The current version of the session tracker is awful [commit](https://github.com/modelorona/level4dissertation/commit/4eaa55075d0e0d8d0450dcbd6b10dc215eff2d7e). I definitely need to refactor (may use [this](https://github.com/pranavpandey/dynamic-engine?utm_source=android-arsenal.com&utm_medium=referral&utm_campaign=7478))
