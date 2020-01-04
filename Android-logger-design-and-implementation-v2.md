@@ -12,8 +12,8 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * ~~Introducing a persistent notification to keep the app alive~~ [commit](https://github.com/modelorona/level4dissertation/commit/18ec47e40cc02d043ce46f3209993f963f44f456)
 * ~~Introducing a persistent service to keep track of when the screen is turned on and off~~ [commit](https://github.com/modelorona/level4dissertation/commit/18ec47e40cc02d043ce46f3209993f963f44f456)
 * ~~Listen to screen lock/unlock for tracking session times~~ [commit](https://github.com/modelorona/level4dissertation/commit/92e6569248fb3173b39d0179b3302d719fd1acff)
-* ~~Track session start and stop times~~
-* ~~Database changes to account for session times~~
+* ~~Track session start and stop times~~ [commit](https://github.com/modelorona/level4dissertation/commit/04bb6d8e4ffda85c413d9c361ac2cb98a7e98086)
+* ~~Database changes to account for session times~~ [commit](https://github.com/modelorona/level4dissertation/commit/f6884fb83d9847415a5a413ee9c477b00166d52c)
 * Reliably run the collecting task in the background
 * There seems to be a lot of calls, which can be confusing. Try to reduce these if possible. This could happen with the introduction of the persistent notification, as the calls were necessary due to the weird alarm manager in android
 
