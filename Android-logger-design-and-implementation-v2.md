@@ -12,8 +12,9 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * ~~Introducing a persistent notification to keep the app alive~~ [commit](https://github.com/modelorona/level4dissertation/commit/18ec47e40cc02d043ce46f3209993f963f44f456)
 * ~~Introducing a persistent service to keep track of when the screen is turned on and off~~ [commit](https://github.com/modelorona/level4dissertation/commit/18ec47e40cc02d043ce46f3209993f963f44f456)
 * ~~Listen to screen lock/unlock for tracking session times~~ [commit](https://github.com/modelorona/level4dissertation/commit/92e6569248fb3173b39d0179b3302d719fd1acff)
-* Track session start and stop times
-* Database changes to account for session times
+* ~~Track session start and stop times~~
+* ~~Database changes to account for session times~~
+* Reliably run the collecting task in the background
 * There seems to be a lot of calls, which can be confusing. Try to reduce these if possible. This could happen with the introduction of the persistent notification, as the calls were necessary due to the weird alarm manager in android
 
 ### Should do?
@@ -35,5 +36,6 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * The current way of collecting usage stats data should not change. It should be parameterised, however, to be able to be called with different start and stop times.
 
 ### Some problems encountered
-* Android system does not let me listen explicitly to system broadcasts, and seems to kill them when I clear the app (solved with https://stackoverflow.com/questions/42126979/cannot-keep-android-service-alive-after-app-is-closed)
-* The current version of the session tracker is awful [commit](https://github.com/modelorona/level4dissertation/commit/4eaa55075d0e0d8d0450dcbd6b10dc215eff2d7e). I definitely need to refactor (may use [this](https://github.com/pranavpandey/dynamic-engine?utm_source=android-arsenal.com&utm_medium=referral&utm_campaign=7478))
+* ~~Android system does not let me listen explicitly to system broadcasts, and seems to kill them when I clear the app~~ (solved with https://stackoverflow.com/questions/42126979/cannot-keep-android-service-alive-after-app-is-closed. also, no longer explicitly listen to broadcasts, DynamicEngine does this for me)
+* ~~The current version of the session tracker is awful [commit](https://github.com/modelorona/level4dissertation/commit/4eaa55075d0e0d8d0450dcbd6b10dc215eff2d7e). I definitely need to refactor (may use [this](https://github.com/pranavpandey/dynamic-engine?utm_source=android-arsenal.com&utm_medium=referral&utm_campaign=7478))~~ UPDATE: switched to DynamicEngine and it works great.
+* UsageStats does not give me session data for the specified time period, it seems. No apps show when exploring small intervals
