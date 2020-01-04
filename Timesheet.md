@@ -83,3 +83,7 @@ No work was done, this was a break.
 
 03/01/2020
 1 hour spent trying to make the session tracker work but no luck. Explored solutions on the internet to see if something already existed (12-1am)
+4 hours working on accurately getting data but no luck (8pm to 11:59am)
+
+04/01/2020
+2 hours and 20 minutes working on accurately getting data but no luck (12-2:20am)
