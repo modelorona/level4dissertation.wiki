@@ -18,7 +18,7 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 
 ### Should do?
 * Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
-* Integrate build system to build apk for easy downloads
+* ~~Integrate build system to build apk for easy downloads~~ [commit](https://github.com/modelorona/level4dissertation/commit/e0bd37de1ee7335287d3d987a2bbf21bf6a3b033)
 * Write tests
 * ~~Allow data collection to be toggled on/off~~ [commit](https://github.com/modelorona/level4dissertation/commit/ecb5811e09cf939658fad460896809fdb24edff3)
 
