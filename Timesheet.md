@@ -87,3 +87,11 @@ No work was done, this was a break.
 
 04/01/2020
 2 hours and 20 minutes working on accurately getting data but no luck (12-2:20am)
+2 hours working on the logger and tracking screen off/on(3-5pm)
+
+05/01/2020
+No work, birthday.
+
+## Week 12
+06/01/2020
+4 hours working on integrating project with Travis so that I can generate apk to be downloaded easily for testing (12-4am)
