@@ -95,3 +95,6 @@ No work, birthday.
 ## Week 12
 06/01/2020
 4 hours working on integrating project with Travis so that I can generate apk to be downloaded easily for testing (12-4am)
+
+07/01/2020
+2 hours working on improving travis build to sign app as well as deploy (10-12pm)
