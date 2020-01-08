@@ -98,3 +98,6 @@ No work, birthday.
 
 07/01/2020
 2 hours working on improving travis build to sign app as well as deploy (10-12pm)
+
+08/01/2020
+6 hours working on getting to a satisfactory travis setup, starting services on reboot, and implementing service engine to keep track of all collector services (12-6pm)
