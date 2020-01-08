@@ -15,6 +15,7 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * ~~Track session start and stop times~~ [commit](https://github.com/modelorona/level4dissertation/commit/04bb6d8e4ffda85c413d9c361ac2cb98a7e98086)
 * ~~Database changes to account for session times~~ [commit](https://github.com/modelorona/level4dissertation/commit/f6884fb83d9847415a5a413ee9c477b00166d52c)
 * ~~Reliably run the collecting task in the background~~ [commit](https://github.com/modelorona/level4dissertation/commit/f6f101fea19256c3080f9a614cc9220032fad9e0)
+* Add a CollectionEngine which orchestrates all of the various collectors (so more can be added easily later on)
 
 ### Should do?
 * Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
