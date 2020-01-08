@@ -21,6 +21,7 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * ~~Integrate build system to build apk for easy downloads~~ [commit](https://github.com/modelorona/level4dissertation/commit/fc282a7f95ee46524b6a5bef34dc3eb6166167d0)
 * Write tests
 * Restart the gathering service if the device is rebooted
+* Restart the app/service if there is a crash
 * ~~Allow data collection to be toggled on/off~~ [commit](https://github.com/modelorona/level4dissertation/commit/ecb5811e09cf939658fad460896809fdb24edff3)
 
 ### Could do?
