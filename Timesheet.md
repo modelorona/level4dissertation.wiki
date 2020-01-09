@@ -102,3 +102,6 @@ No work, birthday.
 08/01/2020
 6 hours working on getting to a satisfactory travis setup, starting services on reboot, and implementing service engine to keep track of all collector services (11:30-5:30pm)
 3 hours working on implementing all the settings in the settings menu (7-10pm)
+
+09/01/2020
+2.5 hours on creating signup and optout forms, intro and debrief scripts, and other explanatory content
