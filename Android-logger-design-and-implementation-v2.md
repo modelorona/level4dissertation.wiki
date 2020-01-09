@@ -32,6 +32,7 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * The user is informed of what is being collected
 * Encrypt the data locally
 * Figure out how to backup the data to an external database while still preserving privacy
+* Integrate app crash tracking service for initial tests.
 
 ### Would do?
 * See if network usage api could be of any use
