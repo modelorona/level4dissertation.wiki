@@ -21,18 +21,18 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 
 ### Should do?
 * Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
-* ~~Integrate build system to build apk for easy downloads~~ [commit](https://github.com/modelorona/level4dissertation/commit/fc282a7f95ee46524b6a5bef34dc3eb6166167d0)
 * Write tests
+* ~~Integrate build system to build apk for easy downloads~~ [commit](https://github.com/modelorona/level4dissertation/commit/fc282a7f95ee46524b6a5bef34dc3eb6166167d0)
 * ~~Restart the gathering service if the device is rebooted~~ [pull request](https://github.com/modelorona/level4dissertation/pull/2)
 * ~~Restart the app/service if there is a crash~~ (will not do this right away, will let test on other's phones to see if any issues pop up)
 * ~~Allow data collection to be toggled on/off~~ [commit](https://github.com/modelorona/level4dissertation/commit/ecb5811e09cf939658fad460896809fdb24edff3)
-* When opting out, copy the unique identifier to be submitted to the form
+* ~~When opting out, copy the unique identifier to be submitted to the form~~ [pull request](https://github.com/modelorona/level4dissertation/pull/6)
 
 ### Could do?
 * The user is informed of what is being collected
 * Encrypt the data locally
 * Figure out how to backup the data to an external database while still preserving privacy
-* Integrate app crash tracking service for initial tests.
+* ~~Integrate app crash tracking service for initial tests.~~[pull request](https://github.com/modelorona/level4dissertation/pull/6)
 
 ### Would do?
 * See if network usage api could be of any use
