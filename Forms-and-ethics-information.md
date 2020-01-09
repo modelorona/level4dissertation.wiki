@@ -1,3 +1,7 @@
-signup form: https://forms.office.com/Pages/DesignPage.aspx?Action=Create#FormId=KVxybjp2UE-B8i4lTwEzyJvubC3h7NpLlB_pIc4zxdhUQ1o4RkFKRzlBM1IwVjJaTjcyQUlYSlZEOC4u&FlexPane=Settings
+signup form: https://forms.gle/YaWi67wJJSWyQBsJ6
 
-information form with ethics links: https://gla-my.sharepoint.com/:w:/r/personal/2255541h_student_gla_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7B3C197303-AF0C-4604-85E8-E8F2188B2BBE%7D&file=Determining%20social%20anxiety%20using%20phone%20based%20sensors.docx&action=default&mobileredirect=true
+contact me form: https://forms.gle/EQRu8bBYfM72tSrV9
+
+optout form: https://forms.gle/QyXcofHGhAomwMMm6
+
+extra info: https://docs.google.com/document/d/1WI7q4hKfE9U-TBpi-lM8IJ_J8yyKnDWutrCyHSY4PJ4/edit?usp=sharing
