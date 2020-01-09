@@ -104,4 +104,5 @@ No work, birthday.
 3 hours working on implementing all the settings in the settings menu (7-10pm)
 
 09/01/2020
-2.5 hours on creating signup and optout forms, intro and debrief scripts, and other explanatory content
+2.5 hours on creating signup and optout forms, intro and debrief scripts, and other explanatory content (12-2:30am)
+2.5 hours working on adding sentry tracking and moving stuff around (5:30-8:00pm)
