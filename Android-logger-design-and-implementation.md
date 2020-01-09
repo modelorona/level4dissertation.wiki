@@ -1,3 +1,5 @@
+SUPERSEDED BY VERSION 2
+
 ### Goal
 Create a logger that can save non-identifiable (?) information about the user's usage statistics using the UsageStats API. Ideally this would be saved on the device and processed on the device. However, various designs will have to be considered that explore the exporting of data while still being ethically correct.
 
@@ -52,11 +54,14 @@ The first version will use WorkManager.
 https://developer.android.com/reference/androidx/work/Constraints.Builder could use this to set constraints.
 The trial run will not have any constraints, as to see how intense it will be on the user's device
 
-22/10/19 -> switch to JobIntentService from AsyncTask to allow usage of AlarmManager. Since AlarmManager should be more battery intensive, it requires services (ffs)
+22/10/19 -> switch to JobIntentService from AsyncTask to allow usage of AlarmManager. Since AlarmManager should be more battery intensive, it requires services
 
-https://stackoverflow.com/questions/40440710/background-service-using-alarm-manager piece of shit system
+https://stackoverflow.com/questions/40440710/background-service-using-alarm-manager
+
 https://stackoverflow.com/questions/10684077/alarmmanager-not-working
+
 https://proandroiddev.com/a-fusion-between-workmanager-and-alarmmanager-fe188e8b53dc
+
 https://www.andreasschrade.com/android-how-to-workmanager
 
 
