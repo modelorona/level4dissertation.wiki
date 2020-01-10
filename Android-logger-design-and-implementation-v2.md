@@ -1,7 +1,10 @@
 [Paper 1](https://arxiv.org/pdf/1911.05683.pdf)
 [Paper 2](https://dl.acm.org/citation.cfm?doid=3290605.3300398)
+[Paper 3](http://www.bhevolution.org/public/document/usingmeasures.pdf)
 
 After doing some research, papers 1 and 2 above, I decided that the next version of the logger should collect data during sessions. This will allow me to see what apps are used only when the phone itself is in use, which should greatly eliminate noise and unnecessary extra data.
+
+Paper 3 describes how to grade the question answers, and which ones to reverse.
 
 ### Some potential problems
 * I cannot estimate how large the data set will be. For individuals that use their phone a lot, this will be much much larger compared to individuals that do not use it much.
