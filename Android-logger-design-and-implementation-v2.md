@@ -29,10 +29,10 @@ After doing some research, papers 1 and 2 above, I decided that the next version
 * ~~When opting out, copy the unique identifier to be submitted to the form~~ [pull request](https://github.com/modelorona/level4dissertation/pull/6)
 
 ### Could do?
-* The user is informed of what is being collected
+* ~~The user is informed of what is being collected~~ (the user can see this by going into settings and clicking on Learn More
 * Encrypt the data locally
 * Figure out how to backup the data to an external database while still preserving privacy
-* ~~Integrate app crash tracking service for initial tests.~~[pull request](https://github.com/modelorona/level4dissertation/pull/6)
+* ~~Integrate app crash tracking service for initial tests.~~ [pull request](https://github.com/modelorona/level4dissertation/pull/6)
 
 ### Would do?
 * See if network usage api could be of any use
