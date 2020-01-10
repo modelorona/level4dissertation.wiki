@@ -106,3 +106,6 @@ No work, birthday.
 09/01/2020
 2.5 hours on creating signup and optout forms, intro and debrief scripts, and other explanatory content (12-2:30am)
 2.5 hours working on adding sentry tracking and moving stuff around (5:30-8:00pm)
+
+10/01/2020
+2 hours turning strings to resources and making the screens scrollable (12-2pm)
