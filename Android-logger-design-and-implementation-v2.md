@@ -50,4 +50,4 @@ Paper 3 describes how to grade the question answers, and which ones to reverse.
 * ~~UsageStats does not give me session data for the specified time period, it seems. No apps show when exploring small intervals~~ UPDATE: this was due to me not enabling the usage stats api permission on the phone. it was 2am, give me a break. still unsure about the accuracy of the api, as the documentation does not mention such small intervals, but will continue on with it
 * ~~Adding new collection/tracker services is not easy, as they have to be managed in multiple places. I need to make a manager for them~~ UPDATE: this was fixed by creating the ServiceEngine class to manage services [pull request](https://github.com/modelorona/level4dissertation/pull/5)
 * Some phones are much more aggressive with keeping the application alive. No current fix for this.(huawei)
-* Does not auto-restart on all devices, tested with huawei and failed.
+* Does not auto-restart on all devices, tested with huawei and failed. (https://stackoverflow.com/questions/48166206/how-to-start-power-manager-of-all-android-manufactures-to-enable-background-and)
