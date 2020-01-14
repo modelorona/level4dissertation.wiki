@@ -16,3 +16,5 @@
 ### May be implemented in the future
 * https://developer.android.com/reference/android/app/usage/UsageStatsManager#isAppInactive(java.lang.String)
 * https://developer.android.com/reference/android/app/usage/NetworkStatsManager
+* how many times app has been launched [look here](https://github.com/carat-project/carat-android/blob/f4242acf3fe8f7db9d2a47ac9af4940ac3eacd39/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/UsageManager.java#L244)
+* [location](https://github.com/carat-project/carat-android/blob/master/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/receivers/LocationReceiver.java)
