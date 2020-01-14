@@ -44,3 +44,13 @@ Discussed how apple paper took session information. This could be a better way t
 ### Post meeting goals set
 See how well this data collection works in practice.
 
+# 2nd semester
+## Week 2
+### Preparation
+Application.
+
+### During the meeting
+Discussed about testing data validity during the first trial. Probably best to use decision trees for now. Look at variance and accuracy statistics.
+
+### Post meeting goals
+Not sure yet.
