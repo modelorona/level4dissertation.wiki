@@ -109,3 +109,13 @@ No work, birthday.
 
 10/01/2020
 2 hours turning strings to resources and making the screens scrollable (12-2pm)
+
+11/01/2020
+2 hours doing research on more intents and playing around with UI (5-7pm)
+
+## Week 13
+14/01/2020
+3 hours adding small changes (4-7pm)
+
+15/01/2020
+11 hours looking at past papers, researching tech, and beginning work on backend server for saving the data. also added check for questions that need to be reversed (11-10pm)
