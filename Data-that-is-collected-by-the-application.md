@@ -20,5 +20,5 @@
 * location categories (when location is on) [location](https://github.com/carat-project/carat-android/blob/master/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/receivers/LocationReceiver.java)
 * what activity is the user doing [google activity transition](https://developers.google.com/location-context/activity-recognition)
 * when a headset has been connected, for music or calls
-* when charging is happening (unlikely)
-* when a call is occurring (unlikely)
+* when charging is happening
+* when a call is occurring
