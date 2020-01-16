@@ -1,6 +1,6 @@
-### Current
+### Current (wip)
 * App usage within sessions
-    * A session is defined as the time between an unlock and a lock of the screen. App usage is made of up the following data points collected per each app used in the session
+    * A session is defined as the time between an unlock and a lock of the screen. App usage is made of up the following data points collected per each app used in the session.
         * Session start/end time
         * App name
         * App package
@@ -16,5 +16,9 @@
 ### May be implemented in the future
 * https://developer.android.com/reference/android/app/usage/UsageStatsManager#isAppInactive(java.lang.String)
 * https://developer.android.com/reference/android/app/usage/NetworkStatsManager
-* how many times app has been launched [look here](https://github.com/carat-project/carat-android/blob/f4242acf3fe8f7db9d2a47ac9af4940ac3eacd39/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/UsageManager.java#L244)
-* [location](https://github.com/carat-project/carat-android/blob/master/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/receivers/LocationReceiver.java)
+* how many times app has been launched [here](https://github.com/carat-project/carat-android/blob/f4242acf3fe8f7db9d2a47ac9af4940ac3eacd39/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/UsageManager.java#L244)
+* location categories (when location is on) [location](https://github.com/carat-project/carat-android/blob/master/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/receivers/LocationReceiver.java)
+* what activity is the user doing [google activity transition](https://developers.google.com/location-context/activity-recognition)
+* when a headset has been connected, for music or calls
+* when charging is happening (unlikely)
+* when a call is occurring (unlikely)
