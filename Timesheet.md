@@ -118,4 +118,15 @@ No work, birthday.
 3 hours adding small changes (4-7pm)
 
 15/01/2020
+2 hours gathering other reports I could use (2-5pm) 
+
+16/01/2020
 11 hours looking at past papers, researching tech, and beginning work on backend server for saving the data. also added check for questions that need to be reversed (11-10pm)
+
+17/01/2020
+6 hours working on gradle build stuff as well as backend server (2-8pm)
+
+18/01/2020
+1 hour fixing a bug on the server (11:30-12:30pm)
+
+18/01/2020
