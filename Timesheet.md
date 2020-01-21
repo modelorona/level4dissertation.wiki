@@ -130,3 +130,12 @@ No work, birthday.
 1 hour fixing a bug on the server (11:30-12:30pm)
 
 18/01/2020
+2 hours fixing some bugs on the server (11-1pm)
+4 hours researching how to handle network requests on android, and finding a good library (7-11pm)
+
+## Week 14
+20/01/2020
+2 hours implementing some network code (7-9pm)
+
+21/01/2020
+4 hours working on making data export work (10-2pm)
