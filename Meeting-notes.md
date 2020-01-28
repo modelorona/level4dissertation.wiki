@@ -54,3 +54,16 @@ Discussed about testing data validity during the first trial. Probably best to u
 
 ### Post meeting goals
 Not sure yet.
+
+## Week 3
+No meeting done
+
+## Week 4
+### Preparation
+Nothing, user trial was running.
+
+### During the meeting
+Talked about how the first trial was going. Discussed about doing benchmarks with the previous project(s), which will involve adding some new data points.
+
+### Post meeting goals
+Finish up current trial and look at data to see if it is consistent or not. Modify app to collect new data points to be ready for 2nd trial.
