@@ -1,4 +1,5 @@
 ### Current (wip)
+* When a phone call starts and stops (the app does not know who you talk to or nor does it record the call)
 * App usage within sessions
     * A session is defined as the time between an unlock and a lock of the screen. App usage is made of up the following data points collected per each app used in the session.
         * Session start/end time
