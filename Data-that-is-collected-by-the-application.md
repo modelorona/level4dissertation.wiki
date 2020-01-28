@@ -16,7 +16,6 @@
 ### Currently planned for addition
 * location categories (when location is on) [location](https://github.com/carat-project/carat-android/blob/master/caratApp/src/main/java/edu/berkeley/cs/amplab/carat/android/receivers/LocationReceiver.java)
 * what activity is the user doing [google activity transition](https://developers.google.com/location-context/activity-recognition)
-* when a call is occurring
 
 
 ### May be implemented in the future
