@@ -139,3 +139,9 @@ No work, birthday.
 
 21/01/2020
 4 hours working on making data export work (10-2pm)
+
+Rest of the week - installed it on other people's phones, let it run and collect data
+
+## Week 15
+28/01/2020
+3.5 hours working on adding call times addition, including upload to server and relevant db changes (9pm-12:30am)
