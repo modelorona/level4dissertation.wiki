@@ -147,4 +147,10 @@ Rest of the week - installed it on other people's phones, let it run and collect
 3.5 hours working on adding call times addition, including upload to server and relevant db changes (9pm-12:30am)
 
 29/01/2020
-1.5 hours working on fixing a bug that prohibited call uploading (11-12:30)
+1.5 hours working on fixing a bug that prohibited call uploading (11pm-12:30)
+.5 hours working on fixing an exception (11:30am - 12)
+2 hours working on adding location (10pm-12)
+2 hours working on server js code (4-6pm)
+
+30/01/2020
+1.5 hours working on location stuff (12-1:30am)
