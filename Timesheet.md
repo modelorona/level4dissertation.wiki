@@ -158,3 +158,6 @@ Rest of the week - installed it on other people's phones, let it run and collect
 
 01/02/2020
 2 hours working on adding viewable id and fixing network bugs (5-7pm)
+
+02/02/2020
+3 hours working on save to csv function (2-5pm)
