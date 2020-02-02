@@ -155,3 +155,6 @@ Rest of the week - installed it on other people's phones, let it run and collect
 30/01/2020
 1.5 hours working on location stuff (12-1:30am)
 8.5 hours working on finalising location sending and saving, including server (2pm-10:30pm)
+
+01/02/2020
+2 hours working on adding viewable id and fixing network bugs (5-7pm)
