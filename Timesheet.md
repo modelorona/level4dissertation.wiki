@@ -161,3 +161,6 @@ Rest of the week - installed it on other people's phones, let it run and collect
 
 02/02/2020
 3 hours working on save to csv function (2-5pm)
+
+03/02/2020
+2 hours working on enabling SSL on database connection (2-4pm)
