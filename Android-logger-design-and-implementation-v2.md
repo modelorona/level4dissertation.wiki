@@ -23,7 +23,7 @@ Paper 3 describes how to grade the question answers, and which ones to reverse.
 * ~~Disallow starting of data until permissions are enabled~~ [pull request](https://github.com/modelorona/level4dissertation/pull/5)
 
 ### Should do?
-* Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it
+* ~~Introduce the gathering of location data. Look at how previous papers did it and see if there's anything of value with it~~ [commit](https://github.com/modelorona/level4dissertation/commit/b6f6db0ca448eb9a82d0a42fe9c44c302489716e)
 * Write tests
 * ~~Integrate build system to build apk for easy downloads~~ [commit](https://github.com/modelorona/level4dissertation/commit/fc282a7f95ee46524b6a5bef34dc3eb6166167d0)
 * ~~Restart the gathering service if the device is rebooted~~ [pull request](https://github.com/modelorona/level4dissertation/pull/2)
@@ -34,7 +34,7 @@ Paper 3 describes how to grade the question answers, and which ones to reverse.
 ### Could do?
 * ~~The user is informed of what is being collected~~ (the user can see this by going into settings and clicking on Learn More
 * Encrypt the data locally
-* Figure out how to backup the data to an external database while still preserving privacy
+* ~~Figure out how to backup the data to an external database while still preserving privacy~~ (database is encrypted at rest, the connection to the server is with https, and the server -> db connected uses tls/ssl)
 * ~~Integrate app crash tracking service for initial tests.~~ [pull request](https://github.com/modelorona/level4dissertation/pull/6)
 
 ### Would do?
@@ -51,3 +51,6 @@ Paper 3 describes how to grade the question answers, and which ones to reverse.
 * ~~Adding new collection/tracker services is not easy, as they have to be managed in multiple places. I need to make a manager for them~~ UPDATE: this was fixed by creating the ServiceEngine class to manage services [pull request](https://github.com/modelorona/level4dissertation/pull/5)
 * Some phones are much more aggressive with keeping the application alive. No current fix for this.(huawei)
 * Does not auto-restart on all devices, tested with huawei and failed. (https://stackoverflow.com/questions/48166206/how-to-start-power-manager-of-all-android-manufactures-to-enable-background-and)
+* some battery savers are more aggressive -> auto re-enable after a certain time
+* some phones have lower ram amount, and even though app does not use much it may still kill
+* some phones completely prevent background processing, and is not pleasant
