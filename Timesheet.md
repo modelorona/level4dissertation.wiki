@@ -162,5 +162,16 @@ Rest of the week - installed it on other people's phones, let it run and collect
 02/02/2020
 3 hours working on save to csv function (2-5pm)
 
+## Week 16
 03/02/2020
 2 hours working on enabling SSL on database connection (2-4pm)
+
+## Week 17
+No work was done, data collection was started.
+
+## Week 18
+No work was done, data collection was finished.
+
+## Week 19
+26/02/2020
+7 hours setting up Python and working on some pre-processing (3:30-10:30pm)
