@@ -1,4 +1,33 @@
 ### Potential ideas
 * Partition the SIAS score into discrete values as well as the data along with it. This will not give me a definite score but more of a range. Could be better for ML learning algorithms.
-* federated ML across devices, so that data does not have to leave, but for this will need a lot of data to be effective
+* federated ML across devices, so that data does not have to leave, but for this will need a lot of data to be effective (won't do as not enough time)
 * basic statistical analysis?
+
+## Data analysis platform
+All data was transferred from remote database to local database to ensure that original data is not deleted. All modifications will be saved to the local database.
+
+The first step is to pre-process all of the data.
+
+The second step will be to see how to combine it into one dataframe (pandas) and then research classifiers as well as run it through the analysis methods of the previous projects and compare with the previous results.
+
+The last step will be to choose the best classifier and try to optimise its parameters.
+
+(subject to change)
+
+### Must Have
+* Fix missing and unknown categories for apps as well as undefined application names
+* Remove IDs that were test/throwaway from the set of user IDs
+* Test with various combinations of the data.
+* Generate related charts and graphs.
+
+### Should Have
+* Partition location data by session times (throw away all locations that are not captured during sessions?)
+* Partition session data between device versions since android 10 is able to collect more data.
+
+### Could Have
+* Switch between different classifiers or settings.
+
+
+### Would have
+* Interactive prompt to run data analysis.
+
