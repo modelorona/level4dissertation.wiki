@@ -14,6 +14,8 @@ The last step will be to choose the best classifier and try to optimise its para
 
 (subject to change)
 
+## Requirements
+
 ### Must Have
 * Fix missing and unknown categories for apps as well as undefined application names
 * Remove IDs that were test/throwaway from the set of user IDs
