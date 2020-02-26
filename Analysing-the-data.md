@@ -33,3 +33,6 @@ The last step will be to choose the best classifier and try to optimise its para
 ### Would have
 * Interactive prompt to run data analysis.
 
+
+## Problems experienced
+* Not all apps are in the Google play store so I need to either look at other stores or manually fill in the missing data.
