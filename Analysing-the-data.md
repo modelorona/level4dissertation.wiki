@@ -36,3 +36,4 @@ The last step will be to choose the best classifier and try to optimise its para
 
 ## Problems experienced
 * Not all apps are in the Google play store so I need to either look at other stores or manually fill in the missing data.
+* There seems to be some rate limiting set by Google, most likely to prevent bots.
