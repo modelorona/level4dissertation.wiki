@@ -67,3 +67,6 @@ Talked about how the first trial was going. Discussed about doing benchmarks wit
 
 ### Post meeting goals
 Finish up current trial and look at data to see if it is consistent or not. Modify app to collect new data points to be ready for 2nd trial.
+
+## Week ?
+Meetings are mainly discussing about my progress, and things to keep track of. Dissertation was started as was data analysis.
