@@ -38,3 +38,4 @@ The last step will be to choose the best classifier and try to optimise its para
 * Not all apps are in the Google play store so I need to either look at other stores or manually fill in the missing data.
 * There seems to be some rate limiting set by Google, most likely to prevent bots.
 * Some apps are not on the Google Play Store (i.e. samsung apps, xiaomi powersaver), and so the categories for these are filled in manually. Some bias or innaccuracy may be present here, but the method for this is to see what categories Google Play store gives similar apps like this. (The category "System" is given to those unknown apps that are obviously part of the system)
+* Some "undefined" applications (uninstalled) have to be kept as such, and then processed before data analysis. Easier to leave unchanged than to have to go through session data and change it there.
