@@ -175,3 +175,6 @@ No work was done, data collection was finished.
 ## Week 19
 26/02/2020
 7 hours setting up Python and working on some pre-processing (3:30-10:30pm)
+
+27/02/2020
+3 hours working on fixing missing categories (2:30 - 5:30pm)
