@@ -33,6 +33,10 @@ The last step will be to choose the best classifier and try to optimise its para
 ### Would have
 * Interactive prompt to run data analysis.
 
+## Things to consider (may be problematic)
+* GPS drift and how it's handled by the Location APIs
+* Which location categorisation API to use (Google looks to be the best)
+* Differences in how data is gathered in this experiment compared to previous, due to api changes or else
 
 ## Problems experienced
 * Not all apps are in the Google play store so I need to either look at other stores or manually fill in the missing data.
