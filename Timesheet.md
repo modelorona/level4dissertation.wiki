@@ -178,3 +178,9 @@ No work was done, data collection was finished.
 
 27/02/2020
 3 hours working on fixing missing categories (2:30 - 5:30pm)
+
+28/02/2020
+3 hours working on fixing location data gathering (1-4pm)
+
+## Week 20
+* hours working on data analysis and fixing up data ()
