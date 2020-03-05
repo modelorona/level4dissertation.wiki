@@ -183,4 +183,11 @@ No work was done, data collection was finished.
 3 hours working on fixing location data gathering (1-4pm)
 
 ## Week 20
-* hours working on data analysis and fixing up data ()
+03/03/2020
+2 hours on data stuff (11:30 - 1:30am)
+
+04/03/2020
+7 hours working on data analysis and fixing up data (1-8pm)
+
+05/03/2020
+7 hours wasting time trying to understand sklearn and its nonsense (1-8pm)
