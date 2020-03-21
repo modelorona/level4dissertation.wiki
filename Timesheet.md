@@ -190,4 +190,10 @@ No work was done, data collection was finished.
 7 hours working on data analysis and fixing up data (1-8pm)
 
 05/03/2020
-7 hours wasting time trying to understand sklearn and its nonsense (1-8pm)
+7 hours spent time trying to understand sklearn and its obtuse errors (1-8pm)
+
+## Week 21 (09/03/2020)
+Worked on dissertation, another trial
+
+## Week 22 (16/03/2020)
+A lot of work on dissertation, trial ended, beginning data analysis
