@@ -193,7 +193,74 @@ No work was done, data collection was finished.
 7 hours spent time trying to understand sklearn and its obtuse errors (1-8pm)
 
 ## Week 21 (09/03/2020)
-Worked on dissertation, another trial
+09/03/2020
+9 hours on dissertation (11am - 8pm)
+
+10/03/2020
+9 hours on dissertation (11am - 8pm)
+
+11/03/2020
+9 hours on dissertation (11am - 8pm)
+
+12/03/2020
+9 hours on dissertation (11am - 8pm)
+
+13/03/2020
+9 hours on dissertation (11am - 8pm)
+
+14/03/2020
+9 hours on dissertation (11am - 8pm)
+
+15/03/2020
+9 hours on dissertation (11am - 8pm)
 
 ## Week 22 (16/03/2020)
-A lot of work on dissertation, trial ended, beginning data analysis
+16/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+17/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+18/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+19/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+20/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+21/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+22/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+## Week 23
+23/03/2020 
+12 hours on dissertation + data analysis (11am - 11pm)
+
+24/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+25/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+26/03/2020
+4 hours on dissertation + data analysis (3pm - 7pm)
+
+27/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+28/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+29/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+## Week 24
+30/03/2020
+12 hours on dissertation + data analysis (11am - 11pm)
+
+31/03/2020
+4 hours on dissertation + data analysis (11am - 3pm)
